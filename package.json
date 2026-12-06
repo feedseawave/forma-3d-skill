@@ -1,0 +1,38 @@
+{
+  "name": "forma-3d-skill",
+  "version": "1.0.0",
+  "description": "Zero-GPU headless 3D STL modeling & 2D line-art-to-STL Agent Skill powered by Forma WASM.",
+  "license": "GPL-3.0-or-later",
+  "author": "feedseawave",
+  "type": "module",
+  "bin": {
+    "forma-cli": "./bin/forma-cli.mjs",
+    "sketch2forma": "./bin/sketch2forma.mjs"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/feedseawave/forma-3d-skill.git"
+  },
+  "homepage": "https://github.com/feedseawave/forma-3d-skill#readme",
+  "bugs": {
+    "url": "https://github.com/feedseawave/forma-3d-skill/issues"
+  },
+  "keywords": [
+    "agent-skill",
+    "forma",
+    "3d-modeling",
+    "stl",
+    "cad",
+    "csg",
+    "wasm",
+    "line-art",
+    "3d-printing",
+    "ai-agents"
+  ],
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "dependencies": {
+    "forma-3d": "^0.4.5"
+  }
+}

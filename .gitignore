@@ -1,0 +1,23 @@
+# Dependencies
+node_modules/
+
+# Generated 3D models, renders, and scratch scripts
+*.stl
+*.glb
+*.obj
+*.3mf
+*.step
+*.stp
+*.blend
+*.png
+*.jpg
+*.jpeg
+*.svg
+*.forma
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.log
